@@ -6,6 +6,6 @@
      realestate.txt  -> for testing the output
      screenshots     -> contains the screenshot of my program after it was run.
 3. Test Documentation:
-    This is the path to the screenshot of my work after i rn the Main.java
+    This is the path to the screenshot of my work after i run the Main.java
 
     Program output  -> screenshots/Screenshot 2025-09-28 154711.png
